@@ -1,0 +1,31 @@
+# never publish
+*.mp4
+*.zip
+audio/
+audio_*/
+recordings_month/
+transcripts_raw/
+transcripts_clean/
+calls_meta.json
+id_map.json
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.gcloudignore
+NLP.json
+
+# local pulls / PII-adjacent
+*_meta.json
+ani_*.csv
+call_account_join.csv
+cancels_*.csv
+cancels_*.json
+military_meta.json
+today_meta.json
+week_meta.json
+tx_*.json
+brm_vs_llm.csv
+care_vs_llm_segments.csv
+download_calls.py
+_pull_*.py
