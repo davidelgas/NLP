@@ -1,6 +1,6 @@
-# Call-reason classification (CSCI E-89b)
+# Call-reason classification (CSCI S-89B)
 
-Tutorial: train a **Keras** multi-label model on **redacted** call transcripts and compare model tags to the contact center’s existing reason tags.
+Tutorial: train a **Keras** multi-class model on **redacted** call transcripts and compare model tags to the contact center’s existing reason tags.
 
 **This repo must not contain audio, raw transcripts, phone numbers, or agent names.**
 
