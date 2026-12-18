@@ -50,3 +50,7 @@ subcodes.txt
 calls_meta_full.json
 !data/metadata/calls_meta.json
 !data/metadata/id_map.json
+!data/metadata/disagreement_review.csv
+!data/metadata/disagreement_review_pass2.csv
+!data/metadata/code_groups.json
+!data/metadata/subcode_groups.json

@@ -1,0 +1,376 @@
+call_id,choice,center,predicted
+call_00002,Cancel,Cancel,Cancel
+call_00011,Connection Issues,Can't Browse,Can't Browse
+call_00020,Login Issues,other,other
+call_00021,Login Issues,Deployed,Reactivate
+call_00023,Cancel,Cancel,Cancel
+call_00028,Connection Issues,On Leave,On Leave
+call_00030,Connection Issues,Disconnects,Disconnects
+call_00031,Billing Inquiry,Cancel,Cancel
+call_00037,Billing Inquiry,Reactivate,Reactivate
+call_00038,Connection Issues,other,other
+call_00051,Billing Inquiry,other,Deployed
+call_00052,Connection Issues,Disconnects,Disconnects
+call_00057,Cancel,Cancel,Cancel
+call_00061,Cancel,Cancel,Cancel
+call_00080,Login Issues,Cancel,Cancel
+call_00085,Connection Issues,Cancel,Deployed
+call_00088,Login Issues,Cancel,Cancel
+call_00090,Login Issues,Deployed,Deployed
+call_00091,Connection Issues,Deployed,Deployed
+call_00097,Connection Issues,Cancel,Cancel
+call_00098,Billing Inquiry,Reactivate,Reactivate
+call_00100,Connection Issues,Deployed,Deployed
+call_00103,Billing Inquiry,Deployed,Cancel
+call_00110,Connection Issues,Cancel,Cancel
+call_00111,Login Issues,Deployed,Deployed
+call_00113,Login Issues,Can't Browse,Can't Browse
+call_00127,Cancel,Deployed,Deployed
+call_00138,Moving,Reactivate,Reactivate
+call_00151,Billing Inquiry,Cancel,Cancel
+call_00152,Connection Issues,Random MAC,Random MAC
+call_00189,Connection Issues,Deployed,Deployed
+call_00191,Billing Inquiry,On Leave,On Leave
+call_00194,Billing Inquiry,Cancel,Cancel
+call_00199,Connection Issues,Can't Browse,Can't Browse
+call_00213,Cancel,Cancel,Cancel
+call_00214,Connection Issues,On Leave,On Leave
+call_00215,Cancel,other,Cancel
+call_00220,Connection Issues,On Leave,On Leave
+call_00222,Connection Issues,Deployed,Deployed
+call_00224,Cancel,Cancel,Cancel
+call_00234,Login Issues,Cancel,Cancel
+call_00235,Billing Inquiry,Reactivate,Reactivate
+call_00238,Cancel,Cancel,Cancel
+call_00254,Connection Issues,Deployed,Deployed
+call_00256,Login Issues,Reactivate,Reactivate
+call_00266,Connection Issues,Password Reset,Password Reset
+call_00269,Billing Inquiry,Deployed,Deployed
+call_00275,Connection Issues,Cancel,Cancel
+call_00277,Moving,Reactivate,Reactivate
+call_00287,Connection Issues,Deployed,Deployed
+call_00293,Moving,Deployed,Deployed
+call_00300,Signup,Cancel,Deployed
+call_00301,Cancel,Cancel,Cancel
+call_00306,Moving,Reactivate,Reactivate
+call_00309,Connection Issues,Deployed,Deployed
+call_00317,Connection Issues,Can't Browse,Can't Browse
+call_00325,Billing Inquiry,other,other
+call_00351,Cancel,Cancel,Cancel
+call_00353,Connection Issues,Sign up,Sign up
+call_00356,Connection Issues,Random MAC,Random MAC
+call_00365,Cancel,other,Cancel
+call_00370,Connection Issues,On Leave,On Leave
+call_00375,Cancel,On Leave,On Leave
+call_00381,Cancel,Reactivate,Reactivate
+call_00391,Connection Issues,other,Deployed
+call_00407,Billing Inquiry,Reactivate,On Leave
+call_00408,Signup,Random MAC,Random MAC
+call_00411,Billing Inquiry,Deployed,Deployed
+call_00417,Cancel,Reactivate,Reactivate
+call_00420,Cancel,Deployed,Deployed
+call_00427,Cancel,Deployed,Cancel
+call_00433,Connection Issues,Random MAC,Random MAC
+call_00440,Connection Issues,Cancel,Cancel
+call_00451,Moving,Cancel,Cancel
+call_00466,Cancel,Cancel,Cancel
+call_00468,Connection Issues,Cancel,Cancel
+call_00469,Billing Inquiry,Reactivate,Reactivate
+call_00472,Connection Issues,Cancel,Cancel
+call_00482,Connection Issues,Deployed,Password Reset
+call_00485,Billing Inquiry,Reactivate,Cancel
+call_00496,Cancel,Deployed,Deployed
+call_00502,Login Issues,Cancel,Cancel
+call_00503,Billing Inquiry,Reactivate,Reactivate
+call_00508,Cancel,Deployed,Reactivate
+call_00512,Moving,Cancel,Cancel
+call_00513,Login Issues,Cancel,Cancel
+call_00520,Cancel,Cancel,Cancel
+call_00524,Cancel,Reactivate,Reactivate
+call_00537,Connection Issues,Cancel,Cancel
+call_00541,Billing Inquiry,Deployed,Cancel
+call_00542,Cancel,Cancel,Reactivate
+call_00549,Connection Issues,Deployed,Deployed
+call_00560,Moving,Deployed,Deployed
+call_00561,Price,Reactivate,Reactivate
+call_00562,Billing Inquiry,Deployed,Cancel
+call_00563,Cancel,Cancel,Cancel
+call_00567,Cancel,Cancel,Cancel
+call_00582,Cancel,Deployed,Deployed
+call_00589,Billing Inquiry,Deployed,Deployed
+call_00590,Billing Inquiry,Cancel,Cancel
+call_00591,Connection Issues,Can't Browse,Can't Browse
+call_00592,Connection Issues,Deployed,Deployed
+call_00595,Connection Issues,Deployed,Deployed
+call_00600,Connection Issues,Cancel,Cancel
+call_00604,Cancel,Cancel,Cancel
+call_00625,Login Issues,Password Reset,Password Reset
+call_00626,Connection Issues,Can't Browse,Can't Browse
+call_00638,Cancel,Cancel,Cancel
+call_00639,Connection Issues,On Leave,On Leave
+call_00642,Billing Inquiry,Sign up,Sign up
+call_00650,Connection Issues,Can't Browse,Can't Browse
+call_00668,Connection Issues,Deployed,Deployed
+call_00672,Login Issues,other,other
+call_00675,Connection Issues,Can't Browse,Can't Browse
+call_00677,Connection Issues,Cancel,Cancel
+call_00695,Connection Issues,Deployed,Deployed
+call_00699,Billing Inquiry,Deployed,Deployed
+call_00701,Cancel,Reactivate,Reactivate
+call_00711,Connection Issues,Reactivate,Reactivate
+call_00719,Billing Inquiry,Cancel,Cancel
+call_00725,Connection Issues,Can't Browse,Can't Browse
+call_00729,Connection Issues,Cancel,Cancel
+call_00730,Login Issues,Deployed,Deployed
+call_00731,NEC,other,other
+call_00733,Connection Issues,Can't Browse,Can't Browse
+call_00735,Cancel,Cancel,Cancel
+call_00762,Connection Issues,Random MAC,Random MAC
+call_00777,Connection Issues,Can't Browse,Can't Browse
+call_00778,Billing Inquiry,Deployed,Deployed
+call_00781,Cancel,Cancel,Cancel
+call_00794,Billing Inquiry,Deployed,Deployed
+call_00796,Cancel,Cancel,Cancel
+call_00813,Connection Issues,Cancel,Deployed
+call_00817,Connection Issues,Cancel,Cancel
+call_00818,Connection Issues,Deployed,Deployed
+call_00822,Cancel,Deployed,Deployed
+call_00829,Connection Issues,other,other
+call_00837,Cancel,Cancel,Cancel
+call_00841,Cancel,Cancel,Cancel
+call_00850,Connection Issues,Deployed,Deployed
+call_00851,Billing Inquiry,Deployed,Deployed
+call_00852,Moving,Cancel,Cancel
+call_00854,Connection Issues,Cancel,Cancel
+call_00856,Login Issues,Random MAC,Random MAC
+call_00857,Connection Issues,Cancel,Cancel
+call_00864,Billing Inquiry,Reactivate,Reactivate
+call_00869,Connection Issues,Cancel,Cancel
+call_00888,Signup,Deployed,Deployed
+call_00898,Billing Inquiry,Deployed,Deployed
+call_00900,Connection Issues,Disconnects,Disconnects
+call_00902,Signup,Reactivate,Reactivate
+call_00904,Moving,Cancel,Cancel
+call_00916,Billing Inquiry,Cancel,Cancel
+call_00922,Connection Issues,Cancel,Can't Browse
+call_00932,Cancel,Cancel,Cancel
+call_00939,Cancel,On Leave,On Leave
+call_00959,Billing Inquiry,Reactivate,Reactivate
+call_00962,Billing Inquiry,Deployed,Deployed
+call_00967,Cancel,Cancel,Cancel
+call_00969,Connection Issues,On Leave,On Leave
+call_00974,Billing Inquiry,Reactivate,Reactivate
+call_00977,Cancel,Cancel,Cancel
+call_00978,Cancel,Deployed,Deployed
+call_00982,Cancel,Cancel,Cancel
+call_00984,Connection Issues,On Leave,On Leave
+call_00989,Cancel,Cancel,Cancel
+call_00994,Moving,On Leave,Cancel
+call_00998,Connection Issues,Deployed,Deployed
+call_01004,Login Issues,Disconnects,Disconnects
+call_01008,Cancel,Cancel,Cancel
+call_01015,Cancel,Cancel,Cancel
+call_01019,Connection Issues,Deployed,Deployed
+call_01020,Login Issues,Reactivate,Reactivate
+call_01023,Connection Issues,Cancel,Cancel
+call_01025,Moving,Cancel,Cancel
+call_01035,Billing Inquiry,Reactivate,Reactivate
+call_01038,Billing Inquiry,Deployed,Deployed
+call_01044,Cancel,other,other
+call_01049,Connection Issues,Disconnects,Disconnects
+call_01059,Cancel,Cancel,Cancel
+call_01066,Cancel,Cancel,Cancel
+call_01073,Connection Issues,Random MAC,Random MAC
+call_01076,Login Issues,Deployed,Reactivate
+call_01086,Cancel,Deployed,Cancel
+call_01091,Login Issues,Password Reset,Password Reset
+call_01097,Cancel,Reactivate,Reactivate
+call_01098,Login Issues,Disconnects,Disconnects
+call_01106,Billing Inquiry,Cancel,Cancel
+call_01107,Connection Issues,other,other
+call_01112,Cancel,Cancel,Reactivate
+call_01116,Login Issues,Password Reset,Password Reset
+call_01117,Cancel,Deployed,Deployed
+call_01121,Connection Issues,Disconnects,Disconnects
+call_01126,Connection Issues,Deployed,Deployed
+call_01144,Connection Issues,Deployed,Deployed
+call_01146,Moving,On Leave,On Leave
+call_01177,Billing Inquiry,Reactivate,Reactivate
+call_01178,Connection Issues,other,other
+call_01179,Connection Issues,Can't Browse,Can't Browse
+call_01188,Connection Issues,Disconnects,Disconnects
+call_01190,Cancel,Cancel,Cancel
+call_01195,Signup,Deployed,Deployed
+call_01196,Login Issues,Cancel,Cancel
+call_01202,Billing Inquiry,Cancel,Cancel
+call_01203,Cancel,Cancel,Cancel
+call_01210,Billing Inquiry,Deployed,Deployed
+call_01220,Login Issues,Cancel,Cancel
+call_01228,Cancel,Cancel,Cancel
+call_01233,Connection Issues,other,other
+call_01234,Connection Issues,Deployed,Deployed
+call_01235,Moving,Cancel,Cancel
+call_01241,Login Issues,Password Reset,Password Reset
+call_01245,Cancel,other,other
+call_01246,Connection Issues,Deployed,Deployed
+call_01271,Connection Issues,On Leave,On Leave
+call_01275,Connection Issues,other,Cancel
+call_01276,Connection Issues,Cancel,Cancel
+call_01283,Cancel,Cancel,Cancel
+call_01285,Billing Inquiry,Reactivate,Reactivate
+call_01286,Connection Issues,Sign up,Sign up
+call_01294,NEC,Sign up,Sign up
+call_01295,Billing Inquiry,Deployed,Deployed
+call_01297,Signup,Disconnects,Disconnects
+call_01306,Connection Issues,Can't Browse,Can't Browse
+call_01309,Connection Issues,Deployed,Deployed
+call_01331,Moving,On Leave,Cancel
+call_01335,Connection Issues,Reactivate,Reactivate
+call_01336,Login Issues,other,other
+call_01338,Billing Inquiry,Cancel,Cancel
+call_01349,Billing Inquiry,Deployed,Deployed
+call_01353,Billing Inquiry,Deployed,Deployed
+call_01359,Login Issues,Deployed,Deployed
+call_01366,Billing Inquiry,Deployed,Deployed
+call_01371,Connection Issues,Deployed,Deployed
+call_01380,Signup,Password Reset,Password Reset
+call_01381,Connection Issues,Disconnects,Disconnects
+call_01387,Billing Inquiry,Deployed,Deployed
+call_01395,Cancel,Cancel,Cancel
+call_01397,Billing Inquiry,Deployed,Deployed
+call_01401,Connection Issues,Can't Browse,Can't Browse
+call_01405,Connection Issues,Cancel,Deployed
+call_01407,Billing Inquiry,Reactivate,Reactivate
+call_01410,Login Issues,other,Sign up
+call_01422,Connection Issues,Random MAC,Random MAC
+call_01425,Connection Issues,Deployed,Deployed
+call_01427,Connection Issues,Random MAC,Random MAC
+call_01428,Connection Issues,Deployed,Deployed
+call_01430,Connection Issues,Cancel,Cancel
+call_01432,Connection Issues,Disconnects,Disconnects
+call_01434,Connection Issues,Can't Browse,Deployed
+call_01440,Connection Issues,Reactivate,Reactivate
+call_01442,Login Issues,Disconnects,Disconnects
+call_01447,Cancel,other,other
+call_01449,Moving,Reactivate,Cancel
+call_01450,Login Issues,Cancel,Cancel
+call_01451,Login Issues,Cancel,Cancel
+call_01456,Billing Inquiry,Reactivate,Reactivate
+call_01465,Connection Issues,Reactivate,Reactivate
+call_01469,Cancel,Cancel,Cancel
+call_01477,Cancel,other,On Leave
+call_01481,Billing Inquiry,Reactivate,Reactivate
+call_01494,Connection Issues,Cancel,Cancel
+call_01531,Login Issues,Cancel,Cancel
+call_01534,Login Issues,Deployed,Deployed
+call_01536,Login Issues,Password Reset,Password Reset
+call_01546,Login Issues,Sign up,Sign up
+call_01555,Billing Inquiry,Cancel,Cancel
+call_01558,Connection Issues,Cancel,Cancel
+call_01560,Login Issues,other,other
+call_01561,Connection Issues,Deployed,Deployed
+call_01568,Connection Issues,Disconnects,Can't Browse
+call_01571,Cancel,Cancel,Cancel
+call_01579,Cancel,Cancel,Cancel
+call_01580,Login Issues,Reactivate,Reactivate
+call_01582,Login Issues,Reactivate,Cancel
+call_01586,Login Issues,other,other
+call_01592,Cancel,Reactivate,Reactivate
+call_01594,Connection Issues,Deployed,Deployed
+call_01601,Connection Issues,Reactivate,Reactivate
+call_01612,Cancel,Cancel,Cancel
+call_01615,Connection Issues,Deployed,Deployed
+call_01620,Login Issues,Cancel,Cancel
+call_01641,Cancel,Cancel,Cancel
+call_01650,Billing Inquiry,Deployed,Deployed
+call_01651,Connection Issues,Disconnects,Disconnects
+call_01654,Cancel,Cancel,Cancel
+call_01656,Cancel,Cancel,Cancel
+call_01657,Connection Issues,other,other
+call_01661,Billing Inquiry,Cancel,Cancel
+call_01662,Billing Inquiry,Cancel,Cancel
+call_01666,Login Issues,Cancel,Can't Browse
+call_01672,Cancel,Reactivate,Reactivate
+call_01674,Connection Issues,On Leave,On Leave
+call_01679,Connection Issues,Deployed,Cancel
+call_01692,Cancel,Deployed,Deployed
+call_01693,Connection Issues,other,other
+call_01700,Cancel,Cancel,Cancel
+call_01701,Billing Inquiry,Deployed,Deployed
+call_01702,Cancel,Reactivate,Deployed
+call_01707,Login Issues,Reactivate,Reactivate
+call_01711,Connection Issues,Sign up,Sign up
+call_01718,Login Issues,Cancel,Cancel
+call_01721,Cancel,other,other
+call_01725,Connection Issues,other,other
+call_01729,Cancel,Reactivate,Reactivate
+call_01732,Login Issues,Cancel,Cancel
+call_01734,Login Issues,On Leave,Deployed
+call_01740,Connection Issues,Random MAC,Random MAC
+call_01743,Connection Issues,Deployed,Deployed
+call_01748,Connection Issues,Sign up,Sign up
+call_01750,Connection Issues,Disconnects,Disconnects
+call_01752,Billing Inquiry,other,other
+call_01761,Connection Issues,Disconnects,Disconnects
+call_01764,Billing Inquiry,other,other
+call_01788,Cancel,Cancel,Cancel
+call_01789,NEC,other,other
+call_01794,Connection Issues,Deployed,Deployed
+call_01797,Connection Issues,Cancel,Cancel
+call_01805,Connection Issues,Deployed,Deployed
+call_01808,Connection Issues,Can't Browse,Cancel
+call_01823,Cancel,other,other
+call_01825,Cancel,Cancel,Cancel
+call_01832,Connection Issues,Disconnects,Disconnects
+call_01835,Connection Issues,On Leave,On Leave
+call_01838,Billing Inquiry,Cancel,Cancel
+call_01841,Cancel,Cancel,Deployed
+call_01846,Cancel,Cancel,Cancel
+call_01850,Cancel,other,other
+call_01868,Moving,Deployed,Deployed
+call_01886,Cancel,Deployed,Deployed
+call_01887,Connection Issues,On Leave,On Leave
+call_01893,Billing Inquiry,Deployed,Deployed
+call_01897,Moving,On Leave,On Leave
+call_01906,Login Issues,Can't Browse,Can't Browse
+call_01910,Billing Inquiry,Cancel,Cancel
+call_01911,Signup,Reactivate,Reactivate
+call_01916,Cancel,Deployed,Deployed
+call_01921,Connection Issues,Reactivate,Cancel
+call_01923,Connection Issues,Reactivate,Reactivate
+call_01929,Connection Issues,Deployed,Deployed
+call_01940,Connection Issues,Sign up,Sign up
+call_01943,Signup,Reactivate,Reactivate
+call_01948,Login Issues,other,other
+call_01966,Login Issues,Random MAC,Random MAC
+call_01975,Connection Issues,On Leave,On Leave
+call_01977,Billing Inquiry,Deployed,Deployed
+call_01989,NEC,Deployed,Deployed
+call_01996,Billing Inquiry,Cancel,Cancel
+call_02000,Billing Inquiry,Reactivate,Reactivate
+call_02005,Cancel,Cancel,Deployed
+call_02006,Login Issues,Can't Browse,Can't Browse
+call_02016,Connection Issues,Deployed,Deployed
+call_02026,Connection Issues,Cancel,Cancel
+call_02030,Signup,Reactivate,Reactivate
+call_02036,Connection Issues,Can't Browse,Can't Browse
+call_02042,Billing Inquiry,Cancel,Cancel
+call_02050,Cancel,Cancel,Cancel
+call_02061,Login Issues,Cancel,Cancel
+call_02063,Billing Inquiry,Reactivate,Reactivate
+call_02076,Signup,Deployed,Deployed
+call_02093,Connection Issues,On Leave,On Leave
+call_02108,Connection Issues,Cancel,Cancel
+call_02111,Billing Inquiry,Reactivate,Deployed
+call_02112,Login Issues,Cancel,Cancel
+call_02115,Billing Inquiry,other,other
+call_02130,Billing Inquiry,Cancel,Cancel
+call_02141,Connection Issues,Random MAC,Random MAC
+call_02144,Connection Issues,Deployed,Deployed
+call_02164,Connection Issues,Deployed,Deployed
+call_02166,Signup,Cancel,Cancel
+call_02173,Cancel,Cancel,Cancel
+call_02178,Connection Issues,Cancel,Cancel
+call_02181,Connection Issues,Cancel,Cancel
+call_02184,Connection Issues,Deployed,Deployed
+call_02205,Billing Inquiry,Cancel,Cancel
