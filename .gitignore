@@ -29,3 +29,24 @@ brm_vs_llm.csv
 care_vs_llm_segments.csv
 download_calls.py
 _pull_*.py
+_ani_to_account.py
+_call_accounts.py
+_call_tenure.py
+_slim_product.py
+_funnel.py
+_mccs_check.py
+call_accounts.csv
+call_tenure.csv
+call_product.csv
+disagreement_review.csv
+disagreement_review_v1_disagreements.csv
+codes.txt
+code_groups.json
+disagreement_review_v2_finecodes.csv
+disagreement_review_pass2.csv
+subcodes.txt
+
+# published, redacted metadata (no ani, agent name, or contact id)
+calls_meta_full.json
+!data/metadata/calls_meta.json
+!data/metadata/id_map.json
