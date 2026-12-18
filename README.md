@@ -4,4 +4,4 @@ Tutorial: train a **Keras** multi-label model on **redacted** call transcripts a
 
 **This repo must not contain audio, raw transcripts, phone numbers, or agent names.**
 
-Redacted sample JSON (when added) lives in `data/sample/`. Stripped tags (`call_id`, `category`, `week` only) live in `data/tags.csv`.
+The redacted transcripts live in `data/transcripts/`, one JSON file per call with the agent and customer channels separate.
